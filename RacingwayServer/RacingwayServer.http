@@ -1,0 +1,6 @@
+@RacingwayServer_HostAddress = http://localhost:5001
+
+GET {{RacingwayServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
