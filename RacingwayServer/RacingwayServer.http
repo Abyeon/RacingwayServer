@@ -1,6 +1,6 @@
 @RacingwayServer_HostAddress = http://localhost:5001
 
-GET {{RacingwayServer_HostAddress}}/weatherforecast/
+GET {{RacingwayServer_HostAddress}}/puzzles/
 Accept: application/json
 
 ###

@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RacingwayServer", "RacingwayServer\RacingwayServer.csproj", "{73506520-38D2-4311-AD37-39523426DAF7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RacingwayCore", "RacingwayCore\RacingwayCore\RacingwayCore.csproj", "{7FB14584-1427-44F2-93F1-A20204A6F80A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{73506520-38D2-4311-AD37-39523426DAF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{73506520-38D2-4311-AD37-39523426DAF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{73506520-38D2-4311-AD37-39523426DAF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7FB14584-1427-44F2-93F1-A20204A6F80A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FB14584-1427-44F2-93F1-A20204A6F80A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FB14584-1427-44F2-93F1-A20204A6F80A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FB14584-1427-44F2-93F1-A20204A6F80A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

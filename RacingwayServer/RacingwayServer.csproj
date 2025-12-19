@@ -7,7 +7,13 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="LiteDB" Version="6.0.0-prerelease.73" />
+        <PackageReference Include="MessagePack" Version="3.1.4" />
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0"/>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\RacingwayCore\RacingwayCore\RacingwayCore.csproj" />
     </ItemGroup>
 
 </Project>

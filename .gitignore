@@ -1,3 +1,7 @@
+# Racingway specific files
+data.db
+data-log.db
+
 # Created by https://www.toptal.com/developers/gitignore/api/rider,dotnetcore,aspnetcore,visualstudio
 # Edit at https://www.toptal.com/developers/gitignore?templates=rider,dotnetcore,aspnetcore,visualstudio
 
